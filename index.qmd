@@ -103,8 +103,10 @@ I study how geographically fragmented sulfur regulation shapes carriers' vessel 
 
 :::
 
-::: {.paper}
+::: {.paper .paper-illustrated}
 ### Instrument Choice in Merger Simulations
+
+<div class="paper-figure"><img class="paper-image" src="images/research-merger.png" alt="Three storefronts, with two grouped together to represent a merger" width="1448" height="1086" loading="lazy"></div>
 
 With Adam Dearing, Lorenzo Magnolfi, and Christopher Sullivan
 :::

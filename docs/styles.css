@@ -454,6 +454,7 @@ details p {
 }
 
 .paper-illustrated > .paper-abstract-links,
+.paper-illustrated > p,
 .paper-illustrated > details {
   grid-column: 1;
   grid-row: 2;
@@ -494,6 +495,7 @@ details p {
     grid-row: 2;
   }
   .paper-illustrated > .paper-abstract-links,
+  .paper-illustrated > p,
   .paper-illustrated > details {
     grid-row: 3;
   }
