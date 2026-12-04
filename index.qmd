@@ -26,11 +26,9 @@ I am on the academic job market in 2026–27.
 [Email](mailto:kgao33@wisc.edu) &nbsp;&nbsp; [CV](files/Kai_Gao_CV.pdf)
 :::
 
-## Working Papers {#working-papers}
+## Job Market Paper {#job-market-paper}
 
 ::: {.paper}
-<p class="paper-label">Job Market Paper</p>
-
 ### [Beyond the Label: Do Ecodesign Regulations Reduce Real-World Energy Use?](files/Gao_JMP.pdf) {#beyond-the-label-do-ecodesign-regulations-reduce-real-world-energy-use-jmp}
 
 <div class="paper-abstract-links">
@@ -47,6 +45,8 @@ This paper studies how ecodesign regulations affect real-world energy use when t
 </div>
 
 :::
+
+## Working Papers {#working-papers}
 
 ::: {.paper}
 ### [Pointwise Conditional Likelihood Estimation of Dynamic Portfolio Games](files/PCCP.pdf)
