@@ -244,17 +244,17 @@ details {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 8px;
-  width: 7.8rem;
-  min-height: 36px;
+  gap: 6px;
+  width: 6.2rem;
+  min-height: 28px;
   font-family: inherit;
-  padding: 6px 13px;
+  padding: 4px 9px;
   box-sizing: border-box;
-  border: 1px solid #c9d9e7;
+  border: 1px solid rgba(36, 85, 122, 0.22);
   border-radius: 5px;
-  background: #f0f5fa;
+  background: rgba(36, 85, 122, 0.07);
   color: #24557a;
-  font-size: 0.88rem;
+  font-size: 0.82rem;
   font-weight: 600;
   line-height: 1.35;
   text-decoration: none;
@@ -262,7 +262,7 @@ details {
 }
 
 .paper summary {
-  width: 7.8rem;
+  width: 6.2rem;
   list-style: none;
 }
 
@@ -411,41 +411,11 @@ details p {
   }
 }
 
-/* Keep both resource buttons aligned while the abstract opens below. */
+/* Keep the compact buttons aligned while the abstract opens below. */
 .paper-abstract-links {
   position: relative;
   margin-top: 13px;
   margin-bottom: 5px;
-  padding: 6px;
-}
-
-/* The tint surrounds the controls only, not the expanded abstract. */
-.paper-abstract-links::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: calc(16rem + 12px);
-  height: 48px;
-  box-sizing: border-box;
-  border: 1px solid rgba(36, 85, 122, 0.18);
-  border-radius: 8px;
-  background: rgba(36, 85, 122, 0.07);
-  pointer-events: none;
-}
-
-.paper-abstract-links summary,
-.paper-abstract-links .synopsis-link {
-  position: relative;
-  background: transparent;
-  border-color: transparent;
-}
-
-.paper-abstract-links summary:hover,
-.paper-abstract-links .synopsis-link:hover,
-.paper-abstract-links details[open] summary {
-  background: rgba(36, 85, 122, 0.09);
-  border-color: transparent;
 }
 
 .paper-abstract-links > p,
@@ -455,6 +425,6 @@ details p {
 
 .paper-abstract-links .synopsis-link {
   position: absolute;
-  top: 6px;
-  left: calc(8.2rem + 6px);
+  top: 0;
+  left: 6.7rem;
 }
