@@ -3,7 +3,7 @@
   --muted: #666666;
   --line: #dedede;
   --link: #24557a;
-  --page-width: 940px;
+  --page-width: 1100px;
 }
 
 /* --------------------------------
@@ -36,6 +36,10 @@ body,
 -------------------------------- */
 
 .page-shell {
+  display: grid;
+  grid-template-columns: 215px minmax(0, 1fr);
+  gap: 58px;
+  align-items: start;
   width: 100%;
   max-width: var(--page-width);
   margin-left: auto;
@@ -93,17 +97,28 @@ main {
    Hero / bio section
 -------------------------------- */
 
-.hero {
-  display: grid;
-  grid-template-columns: 215px minmax(0, 1fr);
-  column-gap: 58px;
-  align-items: start;
-  margin-top: 5px;
-  margin-bottom: 82px;
+.profile-sidebar {
+  position: sticky;
+  top: 40px;
 }
 
-.hero-photo {
-  width: 215px;
+.profile-sidebar h1 {
+  margin: 20px 0 10px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.6rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.profile-role {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.page-content {
+  min-width: 0;
 }
 
 .profile-photo {
@@ -120,16 +135,7 @@ main {
 }
 
 .hero-copy {
-  padding-top: 0;
-}
-
-.hero-copy h1 {
-  margin: -4px 0 28px;
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 2rem;
-  font-weight: 500;
-  line-height: 1.08;
-  letter-spacing: -0.01em;
+  margin-bottom: 52px;
 }
 
 .hero-copy p {
@@ -302,12 +308,11 @@ details p {
     padding-right: 45px;
   }
 
-  .hero {
+  .page-shell {
     grid-template-columns: 190px minmax(0, 1fr);
-    column-gap: 45px;
+    gap: 35px;
   }
 
-  .hero-photo,
   .profile-photo {
     width: 190px;
   }
@@ -316,9 +321,6 @@ details p {
     height: 190px;
   }
 
-  .hero-copy h1 {
-    font-size: 1.9rem;
-  }
 }
 
 /* --------------------------------
@@ -335,14 +337,13 @@ details p {
     padding: 18px 24px 5px;
   }
 
-  .hero {
+  .page-shell {
     display: block;
-    margin-bottom: 58px;
   }
 
-  .hero-photo {
-    width: 190px;
-    margin-bottom: 28px;
+  .profile-sidebar {
+    position: static;
+    margin-bottom: 35px;
   }
 
   .profile-photo {
@@ -350,11 +351,6 @@ details p {
     height: 190px;
   }
 
-  .hero-copy h1 {
-    margin-top: 0;
-    margin-bottom: 22px;
-    font-size: 1.8rem;
-  }
 
   h2 {
     font-size: 1.62rem;
