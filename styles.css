@@ -438,3 +438,66 @@ details p {
   top: 0;
   left: 6.7rem;
 }
+
+/* Small research illustrations sit beside the title and resources. */
+.paper-illustrated {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 145px;
+  column-gap: 24px;
+  align-items: start;
+}
+
+.paper-illustrated > h3 {
+  grid-column: 1;
+  grid-row: 1;
+  margin-bottom: 0;
+}
+
+.paper-illustrated > .paper-abstract-links,
+.paper-illustrated > details {
+  grid-column: 1;
+  grid-row: 2;
+}
+
+.paper-figure {
+  grid-column: 2;
+  grid-row: 1 / 3;
+}
+
+.paper-image {
+  display: block;
+  width: 145px;
+  height: auto;
+  border-radius: 5px;
+}
+
+@media (max-width: 900px) {
+  .paper-illustrated {
+    grid-template-columns: minmax(0, 1fr) 110px;
+    column-gap: 16px;
+  }
+  .paper-image {
+    width: 110px;
+  }
+}
+
+@media (max-width: 680px) {
+  .paper-illustrated {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .paper-figure {
+    grid-column: 1;
+    grid-row: 1;
+    margin-bottom: 16px;
+  }
+  .paper-illustrated > h3 {
+    grid-row: 2;
+  }
+  .paper-illustrated > .paper-abstract-links,
+  .paper-illustrated > details {
+    grid-row: 3;
+  }
+  .paper-image {
+    width: 145px;
+  }
+}

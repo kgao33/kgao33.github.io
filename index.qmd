@@ -29,8 +29,10 @@ Here is my [CV](files/Kai_Gao_CV.pdf).
 
 ## Job Market Paper {#job-market-paper}
 
-::: {.paper}
+::: {.paper .paper-illustrated}
 ### [Beyond the Label: Do Ecodesign Regulations Reduce Real-World Energy Use?](files/Gao_JMP.pdf) {#beyond-the-label-do-ecodesign-regulations-reduce-real-world-energy-use-jmp}
+
+<div class="paper-figure"><img class="paper-image" src="images/research-washing-machine.png" alt="Illustration of a washing machine with an energy label" width="1448" height="1086" loading="lazy"></div>
 
 <div class="paper-abstract-links">
 <a class="synopsis-link" href="files/JMP_synopsis.pdf">Synopsis</a>
@@ -66,8 +68,10 @@ A firm choosing a portfolio of products faces an action space that grows exponen
 </div>
 :::
 
-::: {.paper}
+::: {.paper .paper-illustrated}
 ### What Drives the Repowering of Wind Turbines? Evidence from the Danish Wind Energy Industry
+
+<div class="paper-figure"><img class="paper-image" src="images/research-wind-turbines.png" alt="Illustration of wind turbines in agricultural fields" width="1448" height="1086" loading="lazy"></div>
 
 <details>
 <summary>Abstract</summary>
