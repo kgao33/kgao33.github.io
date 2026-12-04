@@ -51,8 +51,10 @@ This paper studies how ecodesign regulations affect real-world energy use when t
 
 ## Working Papers {#working-papers}
 
-::: {.paper}
+::: {.paper .paper-illustrated}
 ### [Pointwise Conditional Likelihood Estimation of Dynamic Portfolio Games](files/PCCP.pdf)
+
+<div class="paper-figure"><img class="paper-image" src="images/research-portfolios.png" alt="Product portfolios formed from boxes labeled A, B, and C" width="1448" height="1086" loading="lazy"></div>
 
 <div class="paper-abstract-links">
 <a class="synopsis-link" href="files/dynamic_portfolio_games_synopsis.pdf">Synopsis</a>
@@ -85,8 +87,10 @@ Renewable-energy subsidies affect both investment in new equipment and the incen
 
 ## Work in Progress {#work-in-progress}
 
-::: {.paper}
+::: {.paper .paper-illustrated}
 ### Fragmented Environmental Regulation in Global Shipping
+
+<div class="paper-figure"><img class="paper-image" src="images/research-container-ship.png" alt="Illustration of a container ship at sea" width="1448" height="1086" loading="lazy"></div>
 
 <details>
 <summary>Abstract</summary>
