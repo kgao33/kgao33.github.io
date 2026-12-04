@@ -239,6 +239,7 @@ details {
 }
 
 /* Compact, accessible controls for paper resources. */
+.email-button,
 .paper summary,
 .paper .synopsis-link {
   display: inline-flex;
@@ -259,6 +260,13 @@ details {
   line-height: 1.35;
   text-decoration: none;
   cursor: pointer;
+}
+
+.email-button {
+  width: auto;
+  margin-top: 16px;
+  padding-left: 14px;
+  padding-right: 14px;
 }
 
 .paper summary {
@@ -283,6 +291,7 @@ details {
   transform: rotate(45deg) translateY(-2px);
 }
 
+.email-button:hover,
 .paper summary:hover,
 .paper .synopsis-link:hover,
 .paper details[open] summary {
@@ -292,6 +301,7 @@ details {
   text-decoration: none;
 }
 
+.email-button:focus-visible,
 .paper summary:focus-visible,
 .paper .synopsis-link:focus-visible {
   outline: 2px solid #24557a;
