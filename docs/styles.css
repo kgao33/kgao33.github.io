@@ -238,24 +238,78 @@ details {
   margin-bottom: 5px;
 }
 
-summary {
-  display: inline-block;
+/* Compact, accessible controls for paper resources. */
+.paper summary,
+.paper .synopsis-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 36px;
+  padding: 6px 13px;
+  box-sizing: border-box;
+  border: 1px solid #c9d9e7;
+  border-radius: 5px;
+  background: #f0f5fa;
+  color: #24557a;
+  font-size: 0.88rem;
+  font-weight: 600;
+  line-height: 1.35;
+  text-decoration: none;
   cursor: pointer;
-  color: var(--link);
-  font-size: 0.96rem;
+}
+
+.paper summary {
+  width: 7.8rem;
   list-style: none;
 }
 
-summary::-webkit-details-marker {
+.paper summary::-webkit-details-marker {
   display: none;
 }
 
-summary:hover {
-  text-decoration: underline;
+.paper summary::before {
+  content: "";
+  width: 5px;
+  height: 5px;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: rotate(-45deg);
 }
 
-details[open] summary {
-  margin-bottom: 12px;
+.paper details[open] summary::before {
+  transform: rotate(45deg) translateY(-2px);
+}
+
+.paper summary:hover,
+.paper details[open] summary {
+  background: #e2edf6;
+  border-color: #9dbbd2;
+  color: #1c4564;
+  text-decoration: none;
+}
+
+.paper .synopsis-link {
+  background: #eef6f3;
+  border-color: #c5dcd3;
+  color: #28634f;
+}
+
+.paper .synopsis-link:hover {
+  background: #dfeee7;
+  border-color: #94bca9;
+  color: #1f4f3e;
+  text-decoration: none;
+}
+
+.paper summary:focus-visible,
+.paper .synopsis-link:focus-visible {
+  outline: 2px solid #24557a;
+  outline-offset: 3px;
+}
+
+.paper details[open] summary {
+  margin-bottom: 16px;
 }
 
 details p {
@@ -367,14 +421,20 @@ details p {
   }
 }
 
-/* Keep the JMP synopsis beside its abstract toggle. */
+/* Keep both resource buttons aligned while the abstract opens below. */
 .paper-abstract-links {
   position: relative;
+  margin-top: 13px;
+  margin-bottom: 5px;
+}
+
+.paper-abstract-links > p,
+.paper-abstract-links > details {
+  margin: 0;
 }
 
 .paper-abstract-links .synopsis-link {
   position: absolute;
   top: 0;
-  left: 6rem;
-  font-size: 0.96rem;
+  left: 8.45rem;
 }
